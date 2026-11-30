@@ -1,3 +1,114 @@
-<section class="flex min-h-screen items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_top,_#163a68_0%,_#071b3a_58%,_#040e20_100%)] px-6 text-center">
-  <h1 class="backyard-shine text-7xl font-bold tracking-tight sm:text-8xl md:text-9xl">Flamingos</h1>
-</section>
+<% content_for :title, "Flamingos - Stand alone. Gather closer." %>
+<% content_for :head do %>
+  <meta name="description" content="A people-first social space for your own perch, groups you create, and live conversations with no hidden agendas.">
+  <meta name="theme-color" content="#f4472b">
+<% end %>
+
+<div class="flock-page" id="top">
+  <header class="field-header">
+    <a class="wordmark" href="#top" aria-label="Flamingos home">flamingos<span>.</span></a>
+    <nav class="field-nav" aria-label="Main navigation">
+      <a href="#ways"><span>01</span> YOUR SPACES</a>
+      <a href="#calls"><span>02</span> LIVE CALLS</a>
+      <a class="field-nav__promise" href="#promise">NO HIDDEN AGENDAS <span aria-hidden="true">&nearr;</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="landing-hero" aria-labelledby="hero-title">
+      <div class="hero__stage">
+        <%= image_tag "flamingo.png", class: "hero__flamingo", alt: "A bold flamingo illustration in lilac, cream, navy, and gold on a vivid red field", width: 2048, height: 2048, fetchpriority: "high" %>
+        <div class="hero__copy">
+          <p class="hero__eyebrow"><span>F / 01</span> SOCIAL, BACK IN ITS NATURE</p>
+          <h1 id="hero-title">Stand alone.<br>Gather <em>closer.</em></h1>
+          <p class="hero__description">Make a quiet perch, build a flock around what matters, or show up for a live talk. Your social space, on your terms.</p>
+          <a class="hero__button" href="#ways">FIND YOUR WAY IN <span aria-hidden="true">&darr;</span></a>
+          <p class="hero__aside">No hidden agendas.<br>Just room for people.</p>
+        </div>
+
+        <div class="hero__callout hero__callout--call" aria-label="Live calls and talks">
+          <span class="callout__signal" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span><b>CALL / 03</b><br>LIVE TALKS, OPEN FLOOR</span>
+        </div>
+        <div class="hero__callout hero__callout--flock" aria-label="Groups you create">
+          <span class="callout__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span><b>FLOCK / 02</b><br>MAKE YOUR OWN GROUP</span>
+        </div>
+        <span class="hero__stamp" aria-hidden="true">ONE BIRD<br>MANY WAYS<br>TO BELONG</span>
+      </div>
+
+      <div class="hero__ticker" aria-hidden="true">
+        <span>PERCH</span><i></i><span>FLOCK</span><i></i><span>CALL</span><i></i><span>COME AS YOU ARE</span>
+      </div>
+    </section>
+
+    <section class="ways" id="ways" aria-labelledby="ways-title">
+      <div class="ways__heading">
+        <p class="section-kicker"><span>01</span> CONNECTION HAS DISTANCE</p>
+        <h2 id="ways-title">One place.<br><em>Different ways to belong.</em></h2>
+        <p class="ways__intro">Flamingos gather in many ways. So can we. Move between your own space, a group you make, and conversations happening live.</p>
+      </div>
+
+      <div class="ways__line" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="ways__map">
+        <article class="way way--perch">
+          <div class="way__icon way__icon--perch" aria-hidden="true"><i></i></div>
+          <p class="way__label">01 / PERCH</p>
+          <h3>A little space<br>for just you.</h3>
+          <p>Keep a personal corner to share what matters, or simply take a moment to look around.</p>
+        </article>
+        <article class="way way--flock">
+          <div class="way__icon way__icon--flock" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="way__label">02 / FLOCK</p>
+          <h3>Make a group<br>of your own.</h3>
+          <p>Bring people together around a hobby, a neighborhood, an idea, or anything you share.</p>
+        </article>
+        <article class="way way--call">
+          <div class="way__icon way__icon--call" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p class="way__label">03 / CALL</p>
+          <h3>Talk it out<br>in real time.</h3>
+          <p>Host or join a live talk: listen first, speak up, and let a good conversation find its shape.</p>
+        </article>
+      </div>
+
+      <aside class="field-note">
+        <span>FIELD NOTE / 01</span>
+        <p>A flamingo's pink comes from pigments in its food. Their calls and group displays help a colony stay connected. We borrowed the spirit, not the science.</p>
+      </aside>
+    </section>
+
+    <section class="call-room" id="calls" aria-labelledby="call-title">
+      <div class="call-room__signal" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <i></i>
+      </div>
+      <div class="call-room__copy">
+        <p class="section-kicker section-kicker--light"><span>02</span> THE CALL / LIVE CONVERSATIONS</p>
+        <h2 id="call-title">Bring a thought.<br><em>Leave with a flock.</em></h2>
+        <p>Some things are better said out loud. Make a talk for your group, open the room to everyone, or drop in and listen. No stage required.</p>
+        <a class="call-room__link" href="#promise">A more human kind of social <span aria-hidden="true">&nearr;</span></a>
+      </div>
+      <div class="call-room__dial" aria-hidden="true">
+        <span class="dial__top">OPEN FREQUENCY</span>
+        <span class="dial__center">YOU<br>ARE<br>HERE</span>
+        <span class="dial__bottom">SPEAK / LISTEN / GATHER</span>
+      </div>
+    </section>
+
+    <section class="promise" id="promise" aria-labelledby="promise-title">
+      <p class="section-kicker"><span>03</span> NOTHING UP OUR SLEEVE</p>
+      <div class="promise__body">
+        <h2 id="promise-title">Social is for people.<br><em>Let's keep it that way.</em></h2>
+        <p>We want a place where the rules are in the open, your time is respected, and you can connect without being treated like a product.</p>
+        <a class="promise__link" href="#top">BACK TO THE FLOCK <span aria-hidden="true">&uarr;</span></a>
+      </div>
+      <span class="promise__signature" aria-hidden="true">FLAMINGOS / MADE FOR EACH OTHER</span>
+    </section>
+  </main>
+
+  <footer class="field-footer">
+    <a class="wordmark" href="#top">flamingos<span>.</span></a>
+    <span>ALONE IS OKAY. TOGETHER IS BEAUTIFUL.</span>
+    <a href="#top">BACK TO TOP &uarr;</a>
+  </footer>
+</div>
